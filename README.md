@@ -4,10 +4,6 @@
 
 **Software Developer • Frontend & Full-Stack Enthusiast • AI Explorer**
 
-[![Profile Views](https://komarev.com/ghpvc/?username=khadijaAli12&style=for-the-badge&color=blueviolet)](https://github.com/khadijaAli12)
-[![GitHub followers](https://img.shields.io/github/followers/khadijaAli12?style=for-the-badge&logo=github&color=181717)](https://github.com/khadijaAli12?tab=followers)
-
-</div>
 
 ## 👩‍💻 About Me
 
